@@ -38,3 +38,7 @@ docker-compose.override.yml
 # Local source backups and one-time setup script
 /frontend/src-backup-*/
 /frontend/setup-shop.ps1
+
+# Terraform saved plans
+*.tfplan
+*.tfplan.*
