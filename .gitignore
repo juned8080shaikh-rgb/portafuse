@@ -42,3 +42,7 @@ docker-compose.override.yml
 # Terraform saved plans
 *.tfplan
 *.tfplan.*
+
+# Local demo database exports
+/deployment/demo/db/
+*.tar.gz

@@ -1,0 +1,13 @@
+﻿#Why: Caddy sends API requests to Express and other requests to the frontend. Later, we’ll point this DuckDNS hostname to your new EC2 public IP.
+
+AWSTemplateFormatVersion: "2010-09-09"portafuse-juned-demo.duckdns.org {
+    encode zstd gzip
+
+    handle /api/* {
+        reverse_proxy api:5000
+    }
+
+    handle {
+        reverse_proxy frontend:80
+    }
+}
